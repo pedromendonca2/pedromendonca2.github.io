@@ -1,6 +1,6 @@
 # Pedro Mendonça
 
-Site de **Pedro Henrique Mendonça**, desenvolvedor em Vitória, ES: serviços, trabalhos e pedido de orçamento.
+Site de **Pedro Henrique Mendonça**, desenvolvedor em Vila Velha, ES: serviços, trabalhos e pedido de orçamento.
 
 ### [Acessar o site →](https://pedromendonca2.github.io/)
 

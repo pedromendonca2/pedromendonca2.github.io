@@ -1,4 +1,4 @@
-/* Paleta: azul, branco e rosa da bandeira do Espírito Santo, com amarelo de luminária. */
+/* Azul e branco dominam; rosa (a terceira cor da bandeira do Espírito Santo) e amarelo só em detalhes. */
 :root {
   color-scheme: light;
   --rosa: #ffd0dc;
@@ -37,7 +37,7 @@ h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
 h3 { font-size: 1.45rem; }
 
 :focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 6px; }
-.trabalhos :focus-visible, .rodape :focus-visible, .servico:first-child :focus-visible { outline-color: var(--amarelo); }
+.topo :focus-visible, .abertura :focus-visible, .contato .texto :focus-visible, .trabalhos :focus-visible, .rodape :focus-visible, .servico:first-child :focus-visible { outline-color: var(--amarelo); }
 
 .faixa { padding: clamp(56px, 8vw, 104px) var(--margem); }
 
@@ -63,34 +63,42 @@ h3 { font-size: 1.45rem; }
   position: sticky; top: 0; z-index: 10;
   display: flex; align-items: center; gap: 24px;
   padding: 12px var(--margem);
-  background: var(--rosa);
+  background: var(--azul); color: #fff;
 }
-.marca { font: 700 1.25rem/1 var(--titulo); text-decoration: none; margin-right: auto; padding-block: 12px; }
+.topo .botao { background: #fff; border-color: #fff; }
+.topo .botao:hover { background: var(--amarelo); border-color: var(--amarelo); color: var(--noite); }
+.topo .botao.cheio { color: var(--noite); }
+.marca { font: 700 1.25rem/1 var(--titulo); text-decoration: none; margin-right: auto; padding-block: 12px; white-space: nowrap; }
+.nome-curto { display: none; }
 .menu { display: flex; gap: 4px; }
 .menu a { padding: 11px 12px; text-decoration: none; font-weight: 500; border-radius: 8px; }
 .idiomas { display: flex; }
 .idiomas button {
   min-width: 44px; min-height: 44px; border: 0; background: none; border-radius: 8px;
-  color: var(--noite); font: 500 .95rem/1 var(--corpo); cursor: pointer;
+  color: inherit; font: 500 .95rem/1 var(--corpo); cursor: pointer;
 }
-.menu a:hover, .idiomas button:hover { background: rgb(255 255 255 / .55); }
-.idiomas button[aria-pressed="true"] { font-weight: 700; text-decoration: underline 3px var(--azul); text-underline-offset: 6px; }
+.menu a:hover, .idiomas button:hover { background: rgb(255 255 255 / .18); }
+.idiomas button[aria-pressed="true"] { font-weight: 700; text-decoration: underline 3px var(--amarelo); text-underline-offset: 6px; }
 
 /* Abertura */
 .abertura {
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   gap: clamp(28px, 4vw, 64px); align-items: center;
   padding: clamp(16px, 2vw, 28px) var(--margem) 0;
-  background: linear-gradient(var(--rosa) calc(100% - 44px), #fff 0);
+  background: linear-gradient(var(--azul) calc(100% - 44px), #fff 0); color: #fff;
 }
+.abertura .botao { border-color: #fff; color: #fff; }
+.abertura .botao:hover { background: #fff; color: var(--noite); }
+.abertura .botao.cheio { background: var(--amarelo); border-color: var(--amarelo); color: var(--noite); }
+.abertura .botao.cheio:hover { background: #fff; border-color: #fff; }
 .chamada { padding-bottom: 64px; }
 .chamada p { margin: 20px 0 30px; font-size: 1.17rem; max-width: 34em; }
 .acoes { display: flex; flex-wrap: wrap; gap: 12px; }
 .sala { width: 100%; max-width: 660px; height: auto; margin-inline: auto; }
 .sala text { font-family: var(--corpo); font-weight: 700; text-anchor: middle; }
-.sala .gaveta rect { fill: #2a5fca; transition: fill .15s; }
-.sala .gaveta text { fill: #fff; font-size: 22px; }
-.sala .gaveta:hover rect, .sala .gaveta:focus-visible rect { fill: var(--noite); }
+.sala .gaveta rect { fill: #ffdbe5; transition: fill .15s; }
+.sala .gaveta text { fill: var(--noite); font-size: 22px; }
+.sala .gaveta:hover rect, .sala .gaveta:focus-visible rect { fill: #fff; }
 
 /* Serviços */
 .intro { max-width: 40em; margin-bottom: clamp(32px, 4vw, 52px); }
@@ -157,10 +165,10 @@ h3 { font-size: 1.45rem; }
 .trajeto h3 { font-size: 1.25rem; }
 
 /* Contato */
-.contato { background: var(--rosa); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.contato { background: var(--azul); color: #fff; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
 .contato .texto p { margin: 16px 0 22px; font-size: 1.08rem; }
 .canais a { display: inline-block; padding-block: 8px; font-weight: 600; text-underline-offset: 5px; overflow-wrap: anywhere; }
-form { background: #fff; border-radius: 20px; padding: clamp(22px, 3vw, 38px); display: grid; gap: 22px; }
+form { background: #fff; color: var(--noite); border-radius: 20px; padding: clamp(22px, 3vw, 38px); display: grid; gap: 22px; }
 fieldset { border: 0; margin: 0; padding: 0; }
 legend, .campo label { padding: 0; font-weight: 700; margin-bottom: 10px; display: block; }
 .opcoes { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -205,8 +213,16 @@ form small { color: var(--texto-suave); font-size: .92rem; }
   .acoes .botao { width: 100%; }
 }
 
+@media (max-width: 480px) {
+  .nome-longo { display: none; }
+  .nome-curto { display: inline; }
+}
+
 @media (max-width: 400px) {
   .menu a { padding-inline: 9px; font-size: .97rem; }
+  .topo { column-gap: 4px; }
+  .marca { font-size: 1.12rem; }
+  .idiomas button { min-width: 36px; padding-inline: 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

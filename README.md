@@ -1,4 +1,4 @@
-# Pedro Mendonça
+# Pedro Henrique Mendonça
 
 Site de **Pedro Henrique Mendonça**, desenvolvedor em Vila Velha, ES: serviços, trabalhos e pedido de orçamento.
 
@@ -8,11 +8,11 @@ Site de **Pedro Henrique Mendonça**, desenvolvedor em Vila Velha, ES: serviços
 
 HTML, CSS e JavaScript, sem dependências nem etapa de build. As fontes (Gabarito e Figtree) vêm do Google Fonts.
 
-- Português, inglês e alemão. O português fica no próprio `index.html`; as traduções ficam em `script.js`, ligadas pela chave do atributo `data-i18n`.
+- Português, inglês, espanhol e francês. O português fica no próprio `index.html`; as traduções ficam em `script.js`, ligadas pela chave do atributo `data-i18n`.
 - O formulário monta o pedido e abre o WhatsApp com a mensagem pronta. Nada é enviado a servidor nem guardado.
 - Funciona por teclado e com leitor de tela, e respeita `prefers-reduced-motion`.
 
-Ao mudar um texto em português, atualize a mesma chave em `en` e `de`.
+Ao mudar um texto em português, atualize a mesma chave em `en`, `es` e `fr`.
 
 ## Estrutura
 

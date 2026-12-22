@@ -3,343 +3,365 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#080a12" />
-  <meta name="description" content="Portfólio de Pedro Henrique Mendonça, engenheiro de IA e estudante de Ciência da Computação." />
-  <meta property="og:title" content="Pedro Mendonça — AI Engineer" />
-  <meta property="og:description" content="Engenharia de IA, machine learning e software que transforma dados em produto." />
+  <title>Pedro Mendonça: sites, marketplaces e automações</title>
+  <meta name="description" content="Desenvolvedor em Vitória, ES. Faço sites, cuido de lojas em marketplaces e automatizo tarefas repetitivas para empresas." />
+  <meta name="theme-color" content="#ffd0dc" />
+  <meta property="og:title" content="Pedro Mendonça: sites, marketplaces e automações" />
+  <meta property="og:description" content="Eu cuido da parte digital da sua empresa. Veja os trabalhos e peça um orçamento pelo WhatsApp." />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
   <meta property="og:url" content="https://pedromendonca2.github.io/" />
-  <meta property="og:image" content="https://pedromendonca2.github.io/assets/hero-ai.webp" />
+  <meta property="og:image" content="https://pedromendonca2.github.io/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://pedromendonca2.github.io/" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <title>Pedro Mendonça — AI Engineer</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pedro Henrique Mendonça",
+    "jobTitle": "Desenvolvedor de software",
+    "url": "https://pedromendonca2.github.io/",
+    "email": "mailto:mendonca.phsm@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Vitória", "addressRegion": "ES", "addressCountry": "BR" },
+    "knowsAbout": ["Desenvolvimento de sites", "Gestão de marketplace", "Automação de processos", "Inteligência artificial"],
+    "sameAs": ["https://github.com/pedromendonca2", "https://www.linkedin.com/in/pedro-henrique-mendon%C3%A7a-23932426a"]
+  }
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo" data-i18n="skipLink">Ir para o conteúdo</a>
+  <a class="pular" href="#conteudo" data-i18n="skip">Ir para o conteúdo</a>
 
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
-
-  <header class="site-header" id="topo">
-    <div class="container nav-wrap">
-      <a class="brand" href="#topo" aria-label="Pedro Mendonça — início">
-        <span class="brand-mark" aria-hidden="true">P</span>
-        <span>Pedro<span class="brand-dot">.</span></span>
-      </a>
-
-      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav" data-i18n-aria="menuOpen">
-        <span></span><span></span>
-      </button>
-
-      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
-        <a href="#sobre" data-i18n="navAbout">Sobre</a>
-        <a href="#experiencia" data-i18n="navExperience">Experiência</a>
-        <a href="#projetos" data-i18n="navProjects">Projetos</a>
-        <a href="#contato" data-i18n="navContact">Contato</a>
-      </nav>
-
-      <div class="lang-switch" aria-label="Selecionar idioma">
-        <button type="button" data-lang="pt" class="active" aria-pressed="true">PT</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-        <button type="button" data-lang="de" aria-pressed="false">DE</button>
-      </div>
+  <header class="topo" id="topo">
+    <a class="marca" href="#topo">Pedro Mendonça</a>
+    <nav class="menu" aria-label="Seções" data-i18n-label="navLabel">
+      <a href="#servicos" data-i18n="navServices">Serviços</a>
+      <a href="#trabalhos" data-i18n="navWork">Trabalhos</a>
+      <a href="#como-funciona" data-i18n="navHow">Como funciona</a>
+      <a href="#sobre" data-i18n="navAbout">Sobre</a>
+    </nav>
+    <div class="idiomas" role="group" aria-label="Idioma" data-i18n-label="langLabel">
+      <button type="button" data-lang="pt" lang="pt" aria-label="Português" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button type="button" data-lang="de" lang="de" aria-label="Deutsch" aria-pressed="false">DE</button>
     </div>
+    <a class="botao cheio" href="#contato" data-i18n="navQuote">Pedir orçamento</a>
   </header>
 
   <main id="conteudo">
-    <section class="hero container" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <div class="eyebrow">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span data-i18n="heroEyebrow">Engenharia de IA • Vitória, ES</span>
-        </div>
-
-        <h1 id="hero-title" data-i18n-html="heroTitle">
-          Eu construo inteligência que <span>vira produto.</span>
-        </h1>
-
-        <p class="hero-lead" data-i18n="heroLead">
-          Transformo dados, modelos e código em experiências úteis — da ideia ao software funcionando.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projetos">
-            <span data-i18n="heroProjects">Explorar projetos</span>
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M11 6l4 4-4 4" /></svg>
-          </a>
-          <a class="button button-ghost" href="mailto:mendonca.phsm@gmail.com">
-            <span data-i18n="heroContact">Vamos conversar</span>
-          </a>
-        </div>
-
-        <div class="hero-footnote">
-          <span class="mono">AI ENGINEER</span>
-          <span aria-hidden="true">/</span>
-          <span data-i18n="heroStudy">Ciência da Computação • 8º período</span>
+    <section class="abertura">
+      <div class="chamada">
+        <h1 data-i18n="heroTitle">Eu cuido da parte digital da sua empresa.</h1>
+        <p data-i18n="heroLead">Sou Pedro Mendonça, desenvolvedor em Vitória, ES. Faço sites, administro lojas em marketplaces e automatizo o trabalho repetitivo que toma o tempo da sua equipe.</p>
+        <div class="acoes">
+          <a class="botao cheio" href="https://wa.me/5527999046516" data-wa="waHello" target="_blank" rel="noopener" data-i18n="heroWhats">Chamar no WhatsApp</a>
+          <a class="botao" href="#trabalhos" data-i18n="heroWork">Ver trabalhos</a>
         </div>
       </div>
 
-      <div class="hero-visual reveal" data-reveal-delay="120">
-        <div class="art-frame" id="hero-art">
-          <img src="assets/hero-ai.webp" width="1400" height="896" alt="Escultura de dados abstrata em tons azuis e violetas" data-i18n-alt="heroArtAlt" fetchpriority="high" />
-          <div class="art-shade" aria-hidden="true"></div>
-          <div class="art-label art-label-top" aria-hidden="true">
-            <span>01</span>
-            <strong>DATA / ML</strong>
-          </div>
-          <div class="art-label art-label-bottom" aria-hidden="true">
-            <span class="signal"></span>
-            BUILD · LEARN · SHIP
-          </div>
-        </div>
-      </div>
+      <!-- O escritório: janela para a baía de Vitória, com o Convento da Penha e a Terceira Ponte -->
+      <svg class="sala" viewBox="0 0 600 560" role="group" aria-label="Ilustração de um escritório com vista para a Terceira Ponte e o Convento da Penha" data-i18n-label="heroArt">
+        <defs>
+          <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6db1f2" /><stop offset="1" stop-color="#d8edff" /></linearGradient>
+          <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f93e6" /><stop offset="1" stop-color="#1f5ec4" /></linearGradient>
+          <clipPath id="vidro"><rect x="66" y="22" width="468" height="306" rx="6" /></clipPath>
+          <clipPath id="visor"><rect x="184" y="222" width="232" height="145" rx="3" /></clipPath>
+        </defs>
 
-      <a class="scroll-cue" href="#sobre" aria-label="Rolar para a seção Sobre">
-        <span data-i18n="scroll">Role para descobrir</span>
-        <span class="scroll-line" aria-hidden="true"></span>
-      </a>
+        <rect x="52" y="8" width="496" height="334" rx="14" fill="#fff" />
+        <g clip-path="url(#vidro)">
+          <rect x="66" y="22" width="468" height="180" fill="url(#ceu)" />
+          <circle cx="396" cy="74" r="26" fill="#ffc940" />
+          <path d="M262 84c4-14 24-16 30-4 10-7 24 0 23 11h-62c-3-5 2-10 9-7Z" fill="#fff" />
+          <path d="M210 48c3-9 17-11 22-2 8-4 16 1 16 8h-46c-2-4 3-8 8-6Z" fill="#fff" opacity=".8" />
+          <path d="M240 200c40-34 78-30 110-14 34-26 88-34 122-12 24-14 50-12 66-4v32H240Z" fill="#9cc2ee" />
+          <rect x="66" y="192" width="468" height="140" fill="url(#mar)" />
+          <path d="M420 218h70M462 236h50M436 256h38" stroke="#8fc0f7" stroke-width="3" stroke-linecap="round" />
+          <!-- Terceira Ponte -->
+          <path d="M214 176v26M250 170v34M286 163v44M326 156v54M382 156v54M424 163v44M460 170v34M496 176v26" stroke="#c4cfe4" stroke-width="7" />
+          <path d="M180 184C270 164 300 152 354 152s90 12 190 34" fill="none" stroke="#fff" stroke-width="8" />
+          <path d="M180 188C270 168 300 156 354 156s90 12 190 34" fill="none" stroke="#a9b7d2" stroke-width="3" />
+          <!-- Morro e Convento da Penha -->
+          <path d="M66 208c8-52 26-84 52-100 12-8 40-8 52 2 26 22 44 62 74 98-60 12-120 12-178 0Z" fill="#2f8a62" />
+          <path d="M150 104c12-2 18 2 22 6 26 22 42 62 72 98-26 5-54 8-80 9 12-40 6-78-14-113Z" fill="#226b4c" />
+          <path d="M116 108V84h14V70l8-9 8 9v14h26v26Z" fill="#fff" />
+          <path d="M146 84h26v26h-26Z" fill="#dfe6f3" />
+          <path d="M113 85l10-9h7v9ZM144 85v-8h20l11 8Z" fill="#d9694a" />
+          <path d="M121 92h5v8h-5ZM135 76h6v8h-6ZM152 92h5v8h-5ZM162 92h5v8h-5Z" fill="#11264f" />
+          <path d="M90 122c1-12 1-18 0-28" stroke="#6b4b34" stroke-width="3" fill="none" />
+          <path d="M90 94c-9-6-16-2-18 5 7-3 13-3 18-5 9-7 16-3 19 4-8-3-13-3-19-4 0-9 6-13 13-12-6 4-10 7-13 12-2-8-8-12-14-10 6 3 11 5 14 10Z" fill="#226b4c" />
+        </g>
+        <path d="M66 22v306M440 22v306" stroke="#fff" stroke-width="8" />
+        <rect x="40" y="336" width="520" height="14" rx="4" fill="#fff" />
+        <rect x="40" y="346" width="520" height="5" rx="2" fill="#f3b3c5" />
+
+        <!-- Placa na janela -->
+        <path d="M456 96l31-44 31 44" stroke="#11264f" stroke-width="2" fill="none" />
+        <circle cx="487" cy="51" r="4" fill="#11264f" />
+        <rect x="446" y="94" width="82" height="36" rx="6" fill="#11264f" />
+        <text x="487" y="118" font-size="17" fill="#fff" data-i18n="signOpen">Aberto</text>
+
+        <!-- Luminária -->
+        <path d="M36 408V318l34-52" stroke="#11264f" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="36" cy="318" r="6" fill="#f59ab5" />
+        <path d="M56 262l26-16 34 34c-14 14-42 20-58 8Z" fill="#ffc940" />
+        <path d="M82 246l34 34c-6 6-14 10-23 12Z" fill="#e5a91c" />
+        <rect x="14" y="402" width="46" height="9" rx="4" fill="#11264f" />
+
+        <!-- Telefone -->
+        <path d="M108 410l8-18h34l8 18Z" fill="#11264f" />
+        <rect x="104" y="306" width="58" height="98" rx="9" fill="#11264f" />
+        <rect x="109" y="313" width="48" height="84" rx="4" fill="#eaf0fc" />
+        <rect x="113" y="320" width="30" height="13" rx="5" fill="#fff" />
+        <rect x="123" y="338" width="30" height="13" rx="5" fill="#25a35a" />
+        <rect x="113" y="356" width="24" height="13" rx="5" fill="#fff" />
+        <rect x="119" y="374" width="34" height="16" rx="5" fill="#25a35a" />
+
+        <!-- Monitor com um site real -->
+        <path d="M282 372h36l5 32h-46Z" fill="#8b9cc4" />
+        <rect x="250" y="402" width="100" height="9" rx="4" fill="#c4cfe4" />
+        <rect x="176" y="214" width="248" height="164" rx="10" fill="#11264f" />
+        <image href="assets/absconditus.webp" x="184" y="222" width="232" height="145" preserveAspectRatio="xMidYMid slice" clip-path="url(#visor)" />
+
+        <!-- Caixas de encomenda -->
+        <rect x="446" y="342" width="126" height="68" fill="#d99a5b" />
+        <path d="M540 342h32v68h-32Z" fill="#bd7d40" />
+        <rect x="488" y="342" width="16" height="68" fill="#f1cf9d" />
+        <rect x="454" y="374" width="28" height="24" rx="2" fill="#fff" />
+        <path d="M459 381h18M459 387h18M459 393h10" stroke="#11264f" stroke-width="2" />
+        <rect x="462" y="288" width="88" height="54" fill="#e6ac70" />
+        <path d="M526 288h24v54h-24Z" fill="#c98b4d" />
+        <rect x="490" y="288" width="13" height="54" fill="#f7dcb4" />
+
+        <!-- Mesa: cada gaveta leva a um serviço -->
+        <rect x="6" y="410" width="588" height="18" rx="5" fill="#fff" />
+        <path d="M26 514h26v42H32ZM548 514h26l-6 42h-20Z" fill="#11264f" />
+        <rect x="18" y="428" width="564" height="90" fill="#1b4db3" />
+        <rect x="18" y="428" width="564" height="8" fill="#143d92" />
+        <a class="gaveta" href="#automacoes">
+          <rect x="28" y="446" width="174" height="62" rx="7" />
+          <text x="115" y="475" data-i18n="drawerAuto">Automações</text>
+          <path d="M99 491h32" stroke="#ffc940" stroke-width="5" stroke-linecap="round" />
+        </a>
+        <a class="gaveta" href="#sites">
+          <rect x="213" y="446" width="174" height="62" rx="7" />
+          <text x="300" y="475" data-i18n="drawerSites">Sites</text>
+          <path d="M284 491h32" stroke="#ffc940" stroke-width="5" stroke-linecap="round" />
+        </a>
+        <a class="gaveta" href="#marketplace">
+          <rect x="398" y="446" width="174" height="62" rx="7" />
+          <text x="485" y="475" data-i18n="drawerMarket">Marketplace</text>
+          <path d="M469 491h32" stroke="#ffc940" stroke-width="5" stroke-linecap="round" />
+        </a>
+      </svg>
     </section>
 
-    <section class="section about" id="sobre">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="section-kicker">01 — <span data-i18n="aboutKicker">SOBRE</span></p>
-          <h2 data-i18n-html="aboutTitle">Curiosidade técnica.<br /><span>Visão de produto.</span></h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-copy reveal">
-            <p class="about-lead" data-i18n="aboutLead">
-              Sou Pedro, engenheiro de IA e estudante de Ciência da Computação. Gosto do ponto em que pesquisa, engenharia e experiência do usuário se encontram.
-            </p>
-            <p data-i18n="aboutBody">
-              Meu trabalho é tirar ideias do papel: entender o problema, organizar os dados, experimentar modelos e construir a camada de software que coloca tudo em uso. Valorizo soluções claras, testáveis e bem documentadas.
-            </p>
-          </div>
-
-          <div class="principles reveal" data-reveal-delay="100">
-            <article>
-              <span class="principle-number">01</span>
-              <div>
-                <h3 data-i18n="principleOneTitle">Pensar antes de modelar</h3>
-                <p data-i18n="principleOneBody">Bons dados e um problema bem definido vêm primeiro.</p>
-              </div>
-            </article>
-            <article>
-              <span class="principle-number">02</span>
-              <div>
-                <h3 data-i18n="principleTwoTitle">Construir para ser usado</h3>
-                <p data-i18n="principleTwoBody">Tecnologia só cria valor quando encontra pessoas.</p>
-              </div>
-            </article>
-            <article>
-              <span class="principle-number">03</span>
-              <div>
-                <h3 data-i18n="principleThreeTitle">Evoluir com evidência</h3>
-                <p data-i18n="principleThreeBody">Testar, medir, aprender e melhorar continuamente.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="skills-grid reveal">
-          <article class="skill-card">
-            <span class="skill-icon" aria-hidden="true">✦</span>
-            <p class="mono">AI & DATA</p>
-            <h3 data-i18n="skillAi">Inteligência & dados</h3>
-            <ul><li>Python</li><li>Machine Learning</li><li>XGBoost</li><li>pandas</li><li>scikit-learn</li></ul>
-          </article>
-          <article class="skill-card">
-            <span class="skill-icon" aria-hidden="true">⌘</span>
-            <p class="mono">SOFTWARE</p>
-            <h3 data-i18n="skillSoftware">Produto & software</h3>
-            <ul><li>TypeScript</li><li>JavaScript</li><li>React Native</li><li>Node.js</li><li>APIs REST</li></ul>
-          </article>
-          <article class="skill-card">
-            <span class="skill-icon" aria-hidden="true">◇</span>
-            <p class="mono">TOOLING</p>
-            <h3 data-i18n="skillTools">Infra & qualidade</h3>
-            <ul><li>Git</li><li>Docker</li><li>PostgreSQL</li><li>Jest</li><li>CI/CD</li></ul>
-          </article>
-        </div>
+    <section class="faixa" id="servicos">
+      <div class="intro">
+        <h2 data-i18n="servicesTitle">O que posso fazer por você</h2>
+        <p data-i18n="servicesLead">Você pode contratar uma coisa só ou juntar tudo. Quem conversa com você é quem faz o trabalho.</p>
       </div>
+      <ul class="lista">
+        <li class="servico" id="sites">
+          <h3 data-i18n="siteTitle">Sites e landing pages</h3>
+          <p data-i18n="siteBody">Um endereço próprio para o cliente entender o que você vende e falar com você.</p>
+          <ul>
+            <li data-i18n="site1">Site institucional, catálogo ou página de campanha</li>
+            <li data-i18n="site2">Rápido, feito para o celular e preparado para o Google</li>
+            <li data-i18n="site3">Domínio, hospedagem e botão de WhatsApp configurados</li>
+          </ul>
+          <a class="pedir" href="https://wa.me/5527999046516" data-wa="waSite" target="_blank" rel="noopener" data-i18n="siteCta">Quero um site</a>
+        </li>
+        <li class="servico" id="marketplace">
+          <h3 data-i18n="marketTitle">Gestão de marketplace</h3>
+          <p data-i18n="marketBody">Seus anúncios, preços e pedidos em dia, em qualquer marketplace onde você venda.</p>
+          <ul>
+            <li data-i18n="market1">Cadastro e revisão de anúncios: título, fotos e ficha técnica</li>
+            <li data-i18n="market2">Preço e estoque conferidos entre os canais</li>
+            <li data-i18n="market3">Relatório do que vendeu, do que parou e do que mudar</li>
+          </ul>
+          <a class="pedir" href="https://wa.me/5527999046516" data-wa="waMarket" target="_blank" rel="noopener" data-i18n="marketCta">Quero ajuda com a loja</a>
+        </li>
+        <li class="servico" id="automacoes">
+          <h3 data-i18n="autoTitle">Automações</h3>
+          <p data-i18n="autoBody">Se alguém copia e cola a mesma coisa toda semana, um programa pode fazer isso.</p>
+          <ul>
+            <li data-i18n="auto1">Planilhas e relatórios que se preenchem sozinhos</li>
+            <li data-i18n="auto2">Integração entre os sistemas que você já usa</li>
+            <li data-i18n="auto3">Atendimento inicial e avisos pelo WhatsApp</li>
+          </ul>
+          <a class="pedir" href="https://wa.me/5527999046516" data-wa="waAuto" target="_blank" rel="noopener" data-i18n="autoCta">Quero automatizar uma tarefa</a>
+        </li>
+        <li class="servico" id="sistemas">
+          <h3 data-i18n="sysTitle">Sistemas e IA sob medida</h3>
+          <p data-i18n="sysBody">Para quando a planilha não dá mais conta e nenhum programa pronto serve.</p>
+          <ul>
+            <li data-i18n="sys1">Painéis, cadastros e áreas de cliente com login</li>
+            <li data-i18n="sys2">Assistentes que respondem com base nos seus documentos</li>
+            <li data-i18n="sys3">Aplicativos para Android e iPhone</li>
+          </ul>
+          <a class="pedir" href="https://wa.me/5527999046516" data-wa="waSys" target="_blank" rel="noopener" data-i18n="sysCta">Quero um sistema</a>
+        </li>
+      </ul>
     </section>
 
-    <section class="section experience" id="experiencia">
-      <div class="container">
-        <div class="section-heading section-heading-row reveal">
-          <div>
-            <p class="section-kicker">02 — <span data-i18n="experienceKicker">TRAJETÓRIA</span></p>
-            <h2 data-i18n-html="experienceTitle">Aprender fazendo.<br /><span>Entregar aprendendo.</span></h2>
-          </div>
-          <p class="heading-note" data-i18n="experienceNote">Uma trajetória guiada por problemas reais e vontade de construir.</p>
-        </div>
-
-        <div class="timeline reveal">
-          <article class="timeline-item">
-            <div class="timeline-date"><span data-i18n="current">ATUAL</span></div>
-            <div class="timeline-marker"><span></span></div>
-            <div class="timeline-content">
-              <p class="mono">EASE SAÚDE</p>
-              <h3 data-i18n="experienceRole">Engenheiro de IA</h3>
-              <p data-i18n="experienceBody">Desenvolvimento de soluções de inteligência artificial aplicadas a produtos e processos de saúde.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date"><span data-i18n="inProgress">EM CURSO</span></div>
-            <div class="timeline-marker"><span></span></div>
-            <div class="timeline-content">
-              <p class="mono">COMPUTER SCIENCE</p>
-              <h3 data-i18n="educationTitle">Ciência da Computação</h3>
-              <p data-i18n="educationBody">8º período, aprofundando fundamentos de software, dados e inteligência artificial.</p>
-            </div>
-          </article>
-        </div>
+    <section class="faixa trabalhos" id="trabalhos">
+      <div class="intro">
+        <h2 data-i18n="workTitle">Trabalhos</h2>
+        <p data-i18n="workLead">Projetos que construí sozinho ou em equipe, com o que cada um entrega.</p>
       </div>
-    </section>
 
-    <section class="section projects" id="projetos">
-      <div class="container">
-        <div class="section-heading section-heading-row reveal">
-          <div>
-            <p class="section-kicker">03 — <span data-i18n="projectsKicker">PROJETOS SELECIONADOS</span></p>
-            <h2 data-i18n-html="projectsTitle">Do conceito ao<br /><span>repositório.</span></h2>
-          </div>
-          <p class="heading-note" data-i18n="projectsNote">Projetos que combinam engenharia, dados e construção de produto.</p>
+      <article class="trabalho">
+        <a href="https://absconditus.org/pt/" target="_blank" rel="noopener"><img class="tela" src="assets/absconditus.webp" width="1440" height="900" alt="Página inicial do Absconditus, com o título Cristo no centro da página" data-i18n-alt="absAlt" /></a>
+        <div class="texto">
+          <h3>Absconditus</h3>
+          <p data-i18n="absBody">Biblioteca digital em português e inglês, com mais de 600 páginas no ar. Tem busca, contas de leitor, marcações sincronizadas e leitura sem internet depois de instalada no celular.</p>
+          <p data-i18n="absBody2">O site inteiro, os PDFs e os EPUBs são gerados por programa a partir dos textos. Publicar um livro novo não exige montar página à mão. Feito em dupla.</p>
+          <p class="tecnica">Python, JavaScript, Firebase, Cloudflare, PWA</p>
+          <a class="elo" href="https://absconditus.org/pt/" target="_blank" rel="noopener" data-i18n="absLink">Visitar absconditus.org</a>
         </div>
+      </article>
 
-        <div class="project-list">
-          <article class="project-card project-liftup reveal">
-            <div class="project-info">
-              <div class="project-topline">
-                <span class="project-index">01</span>
-                <span class="project-type" data-i18n="liftupType">APP MOBILE • FULL STACK</span>
-              </div>
-              <h3>LiftUp</h3>
-              <p data-i18n="liftupBody">Aplicativo fitness para criar, organizar e acompanhar treinos. Uma experiência mobile completa, apoiada por API, autenticação, persistência e testes.</p>
-              <ul class="tags"><li>React Native</li><li>Expo</li><li>Node.js</li><li>PostgreSQL</li></ul>
-              <a class="project-link" href="https://github.com/pedromendonca2/liftup" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="viewRepository">Ver repositório</span>
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6" /></svg>
-              </a>
-            </div>
-            <div class="project-visual liftup-visual" aria-hidden="true">
-              <div class="phone">
-                <div class="phone-status"><span>9:41</span><i></i></div>
-                <p class="phone-overline">YOUR TRAINING</p>
-                <strong>Ready to<br />lift up?</strong>
-                <div class="workout-row active"><span>A</span><div><b>Upper body</b><small>6 exercises</small></div><em>→</em></div>
-                <div class="workout-row"><span>B</span><div><b>Lower body</b><small>5 exercises</small></div><em>→</em></div>
-                <div class="phone-tabs"><i></i><i></i><i></i></div>
-              </div>
-              <span class="visual-caption">MOBILE EXPERIENCE</span>
-            </div>
-          </article>
-
-          <article class="project-card project-tiresias reveal">
-            <div class="project-info">
-              <div class="project-topline">
-                <span class="project-index">02</span>
-                <span class="project-type" data-i18n="tiresiasType">MACHINE LEARNING • DATA</span>
-              </div>
-              <h3>Tiresias</h3>
-              <p data-i18n="tiresiasBody">Pipeline de dados e machine learning para prever aluguéis residenciais na Grande Vitória, da coleta em múltiplas fontes à validação e inferência do modelo.</p>
-              <ul class="tags"><li>Python</li><li>XGBoost</li><li>Web Scraping</li><li>Data Science</li></ul>
-              <a class="project-link" href="https://github.com/ia-ufes/2026-1-projeto-grupo-14" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="viewRepository">Ver repositório</span>
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6" /></svg>
-              </a>
-            </div>
-            <div class="project-visual tiresias-visual" aria-hidden="true">
-              <div class="data-panel">
-                <div class="data-head"><span>PREDICTION / RENT</span><i>LIVE MODEL</i></div>
-                <div class="data-value"><small>ESTIMATED VALUE</small><strong>R$ 2.840</strong><span>↗ 8.4%</span></div>
-                <svg class="chart" viewBox="0 0 520 190" preserveAspectRatio="none">
-                  <defs><linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8c7bff" stop-opacity=".38"/><stop offset="1" stop-color="#8c7bff" stop-opacity="0"/></linearGradient></defs>
-                  <path class="chart-grid" d="M0 30H520M0 80H520M0 130H520M0 180H520" />
-                  <path class="chart-area" d="M0 160 C55 155 70 115 120 125 S190 95 225 105 S280 55 325 75 S390 35 425 50 S480 17 520 25 V190 H0Z" />
-                  <path class="chart-line" d="M0 160 C55 155 70 115 120 125 S190 95 225 105 S280 55 325 75 S390 35 425 50 S480 17 520 25" />
-                  <circle cx="425" cy="50" r="5" />
-                </svg>
-                <div class="data-foot"><span>VITÓRIA</span><span>7 CITIES</span><span>XGBOOST</span></div>
-              </div>
-              <span class="visual-caption">DATA → DECISION</span>
-            </div>
-          </article>
-          <article class="project-card project-hackatruck reveal">
-            <div class="project-info">
-              <div class="project-topline">
-                <span class="project-index">03</span>
-                <span class="project-type" data-i18n="hackatruckType">PROGRAMA DE INOVAÇÃO • IA & MOBILE</span>
-              </div>
-              <h3>HackaTruck</h3>
-              <p data-i18n="hackatruckBody">Aplicativo iOS desenvolvido em Swift durante o HackaTruck, explorando integração com serviços cognitivos, nuvem e construção de produto mobile.</p>
-              <ul class="tags"><li>Swift</li><li>IBM Cloud</li><li>IA</li><li>Inovação</li></ul>
-              <a class="project-link" href="https://hackatruck.com.br/" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="viewWebsite">Ver site</span>
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6" /></svg>
-              </a>
-            </div>
-            <div class="project-visual hackatruck-visual">
-              <img class="project-image" src="assets/hackatruck-app.svg" alt="Prévia do aplicativo iOS desenvolvido em Swift no HackaTruck" data-i18n-alt="hackatruckImageAlt" />
-              <span class="visual-caption">MOBILE · CLOUD · AI</span>
-            </div>
-          </article>
-          <article class="project-card project-tov reveal">
-            <div class="project-info">
-              <div class="project-topline">
-                <span class="project-index">04</span>
-                <span class="project-type" data-i18n="tovType">WEBSITE • DESENVOLVIMENTO WEB</span>
-              </div>
-              <h3>TOV Adv</h3>
-              <p data-i18n="tovBody">Website institucional para escritório de advocacia, com foco em presença digital, clareza de informação e experiência responsiva.</p>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>UX</li></ul>
-              <a class="project-link" href="https://tovadv.com.br/" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="viewWebsite">Ver site</span>
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6" /></svg>
-              </a>
-            </div>
-            <div class="project-visual tov-visual">
-              <img class="project-image" src="assets/tov-website.svg" alt="Prévia visual do website institucional da TOV Adv" data-i18n-alt="tovImageAlt" />
-              <span class="visual-caption">BRAND · WEB · RESPONSIVE</span>
-            </div>
-          </article>
+      <article class="trabalho">
+        <a href="https://tov.adv.br/" target="_blank" rel="noopener"><img class="tela" src="assets/tov.webp" width="1440" height="900" loading="lazy" alt="Página inicial do site da TOV Advogados" data-i18n-alt="tovAlt" /></a>
+        <div class="texto">
+          <h3>TOV Advogados</h3>
+          <p data-i18n="tovBody">Site de um escritório de advocacia de Vitória. Tem uma página para cada área de atuação, seção de artigos, dúvidas frequentes, mapa e contato direto pelo WhatsApp.</p>
+          <p data-i18n="tovBody2">Inclui aviso e preferências de privacidade. Feito em dupla, pela Meridian.</p>
+          <a class="elo" href="https://tov.adv.br/" target="_blank" rel="noopener" data-i18n="tovLink">Visitar tov.adv.br</a>
         </div>
+      </article>
+
+      <article class="trabalho">
+        <div class="painel">
+          <p class="fala minha" data-i18n="ragQ">Qual a dose atual de losartana?</p>
+          <p class="fala" data-i18n="ragA">50 mg, uma vez ao dia, conforme a evolução de 12/03. A dose anterior era de 25 mg.</p>
+          <p class="fala minha" data-i18n="ragQ2">Houve queixa de dor no peito no último ano?</p>
+          <p class="fala" data-i18n="ragA2">Não há registro dessa queixa nas evoluções do período.</p>
+          <small data-i18n="ragNote">Conversa ilustrativa, com dados fictícios.</small>
+        </div>
+        <div class="texto">
+          <h3 data-i18n="ragTitle">Assistente para prontuários</h3>
+          <p data-i18n="ragBody">Desenvolvido na Ease Saúde. O médico pergunta em português e recebe a resposta com base no histórico do paciente, ou pede um resumo organizado em sete seções.</p>
+          <p data-i18n="ragBody2">Nos testes, resumir um histórico de 100 registros levou de 28 a 35 segundos, com o modelo de IA rodando em servidor próprio.</p>
+          <p class="tecnica">Python, FastAPI, RabbitMQ, ChromaDB, Ollama, Angular</p>
+        </div>
+      </article>
+
+      <article class="trabalho">
+        <div class="painel">
+          <dl class="ficha">
+            <dt data-i18n="tirType">Imóvel</dt><dd data-i18n="tirTypeV">Casa em Valparaíso, Serra</dd>
+            <dt data-i18n="tirArea">Área</dt><dd>242 m²</dd>
+            <dt data-i18n="tirRooms">Cômodos</dt><dd data-i18n="tirRoomsV">4 quartos, 3 banheiros, 3 vagas</dd>
+          </dl>
+          <p class="estimativa"><span data-i18n="tirEst">Aluguel mensal estimado</span><strong data-i18n="tirPrice">R$ 5.250</strong></p>
+          <small data-i18n="tirNote">Saída real do modelo para um dos exemplos do repositório.</small>
+        </div>
+        <div class="texto">
+          <h3>Tirésias</h3>
+          <p data-i18n="tirBody">Estima o aluguel de casas e apartamentos em sete cidades da Grande Vitória a partir dos dados de um anúncio.</p>
+          <p data-i18n="tirBody2">Avaliado em 726 imóveis: em metade deles, o erro ficou abaixo de 17,5%. Feito em trio na UFES.</p>
+          <p class="tecnica">Python, machine learning, pandas</p>
+          <a class="elo" href="https://github.com/pedromendonca2/tiresias" target="_blank" rel="noopener" data-i18n="tirLink">Ver o código do Tirésias</a>
+        </div>
+      </article>
+
+      <article class="trabalho">
+        <div class="celulares">
+          <img src="assets/liftup-1.webp" width="390" height="800" loading="lazy" alt="Tela inicial do LiftUp com os treinos cadastrados" data-i18n-alt="liftAlt1" />
+          <img src="assets/liftup-2.webp" width="390" height="800" loading="lazy" alt="Tela de criação de treino do LiftUp" data-i18n-alt="liftAlt2" />
+        </div>
+        <div class="texto">
+          <h3>LiftUp</h3>
+          <p data-i18n="liftBody">Aplicativo de treino para celular que funciona sem internet e sem cadastro. Cronometra a sessão e calcula a carga da próxima pelas repetições que a pessoa conseguiu fazer.</p>
+          <p data-i18n="liftBody2">Testes automáticos rodam a cada alteração no código. Feito em equipe de três.</p>
+          <p class="tecnica">React Native, TypeScript, Node.js, PostgreSQL</p>
+          <a class="elo" href="https://github.com/pedromendonca2/liftup" target="_blank" rel="noopener" data-i18n="liftLink">Ver o código do LiftUp</a>
+        </div>
+      </article>
+
+      <div class="outros">
+        <h3 data-i18n="moreTitle">Também fiz</h3>
+        <ul>
+          <li><strong>KipuBank V3</strong><span data-i18n="moreKipu">Contrato inteligente que recebe tokens e converte tudo para dólar digital.</span> <a href="https://github.com/pedromendonca2/KipuBankV3" target="_blank" rel="noopener" data-i18n="codeKipu">Código do KipuBank</a></li>
+          <li><strong data-i18n="moreAudioT">Streaming de áudio</strong><span data-i18n="moreAudio">Servidor em Python que transmite música para vários ouvintes ao mesmo tempo.</span> <a href="https://github.com/pedromendonca2/Redes" target="_blank" rel="noopener" data-i18n="codeAudio">Código do streaming</a></li>
+          <li><strong>HackaTruck</strong><span data-i18n="moreHacka">Aplicativos para iPhone em Swift, feitos no programa de formação.</span> <a href="https://github.com/pedromendonca2/Hackatruck" target="_blank" rel="noopener" data-i18n="codeHacka">Código dos aplicativos</a></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section contact-section" id="contato">
-      <div class="container">
-        <div class="contact-card reveal">
-          <div class="contact-orbit" aria-hidden="true"><span></span><span></span><i></i></div>
-          <p class="section-kicker">04 — <span data-i18n="contactKicker">CONTATO</span></p>
-          <h2 data-i18n-html="contactTitle">Tem uma ideia em mente?<br /><span>Vamos construí-la.</span></h2>
-          <p data-i18n="contactBody">Estou disponível para conversar sobre projetos, pesquisa, tecnologia e boas oportunidades.</p>
-          <a class="contact-email" href="mailto:mendonca.phsm@gmail.com">
-            <span>mendonca.phsm@gmail.com</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg>
-          </a>
-          <div class="social-links">
-            <a href="https://github.com/pedromendonca2" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
-            <a href="https://www.linkedin.com/in/pedro-henrique-mendon%C3%A7a-23932426a" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
-            <a href="https://wa.me/5527999046516" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a>
-          </div>
-        </div>
+    <section class="faixa passos" id="como-funciona">
+      <div class="intro">
+        <h2 data-i18n="howTitle">Como funciona</h2>
       </div>
+      <ol>
+        <li><h3 data-i18n="how1">Conversa</h3><p data-i18n="how1b">Você conta o problema. Eu digo se dá para resolver e se vale a pena.</p></li>
+        <li><h3 data-i18n="how2">Proposta</h3><p data-i18n="how2b">Você recebe por escrito o que será feito, o prazo e o preço.</p></li>
+        <li><h3 data-i18n="how3">Construção</h3><p data-i18n="how3b">Você acompanha por um link de teste e pede ajustes antes de publicar.</p></li>
+        <li><h3 data-i18n="how4">Entrega</h3><p data-i18n="how4b">Tudo fica no seu nome, com os acessos e a explicação de como usar.</p></li>
+      </ol>
+    </section>
+
+    <section class="faixa sobre" id="sobre">
+      <div>
+        <h2 data-i18n="aboutTitle">Quem faz o trabalho</h2>
+        <p data-i18n="about1">Sou desenvolvedor full stack: faço a tela que o cliente vê, o servidor por trás dela e a publicação. Nos últimos projetos, trabalhei bastante com inteligência artificial.</p>
+        <p data-i18n="about2">Já construí sistema para médico, aplicativo para quem treina e biblioteca para quem lê. Em todos, começo por entender quem vai usar e o que essa pessoa precisa resolver.</p>
+      </div>
+      <ul class="trajeto">
+        <li><h3 data-i18n="job1">Gestor de TI, Controltech</h3><p data-i18n="job1b">Trabalho atual, em um escritório de contabilidade e auditoria.</p></li>
+        <li><h3 data-i18n="job2">Desenvolvedor full stack, Ease Saúde</h3><p data-i18n="job2b">Um ano e meio desenvolvendo software para a área da saúde.</p></li>
+        <li><h3 data-i18n="job3">Ciência da Computação, UFES</h3><p data-i18n="job3b">Graduação em curso, 8º período.</p></li>
+      </ul>
+    </section>
+
+    <section class="faixa contato" id="contato">
+      <div class="texto">
+        <h2 data-i18n="contactTitle">Conte o que você precisa</h2>
+        <p data-i18n="contactLead">Preencha o pedido e ele abre pronto no seu WhatsApp. Se preferir, escreva direto por um destes canais.</p>
+        <ul class="canais">
+          <li><a href="https://wa.me/5527999046516" data-wa="waHello" target="_blank" rel="noopener">WhatsApp: (27) 99904-6516</a></li>
+          <li><a href="mailto:mendonca.phsm@gmail.com">mendonca.phsm@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/pedro-henrique-mendon%C3%A7a-23932426a" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/pedromendonca2" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <form id="pedido">
+        <fieldset>
+          <legend data-i18n="formNeed">Do que você precisa?</legend>
+          <div class="opcoes">
+            <label><input type="checkbox" name="servico" id="op-site" /><span data-i18n="optSite">Site</span></label>
+            <label><input type="checkbox" name="servico" id="op-market" /><span data-i18n="optMarket">Marketplace</span></label>
+            <label><input type="checkbox" name="servico" id="op-auto" /><span data-i18n="optAuto">Automação</span></label>
+            <label><input type="checkbox" name="servico" id="op-sys" /><span data-i18n="optSys">Sistema ou IA</span></label>
+            <label><input type="checkbox" name="servico" id="op-outro" /><span data-i18n="optOther">Ainda não sei</span></label>
+          </div>
+        </fieldset>
+        <div class="campo">
+          <label for="nome" data-i18n="formName">Seu nome</label>
+          <input id="nome" name="nome" autocomplete="name" required />
+        </div>
+        <div class="campo">
+          <label for="detalhes" data-i18n="formMsg">Conte um pouco sobre a sua empresa e o problema</label>
+          <textarea id="detalhes" name="detalhes"></textarea>
+        </div>
+        <button class="botao cheio" type="submit" data-i18n="formSend">Abrir pedido no WhatsApp</button>
+        <small data-i18n="formNote">Este site não guarda o que você escreve aqui.</small>
+      </form>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <a class="brand footer-brand" href="#topo"><span class="brand-mark" aria-hidden="true">P</span><span>Pedro<span class="brand-dot">.</span></span></a>
-      <p><span data-i18n="footerMade">Projetado e construído com intenção.</span> <span>© <span id="year">2026</span></span></p>
-      <a class="back-top" href="#topo"><span data-i18n="backTop">Voltar ao topo</span> ↑</a>
-    </div>
+  <footer class="rodape">
+    <p>Pedro Henrique Mendonça, Vitória, ES</p>
+    <a href="https://github.com/pedromendonca2/pedromendonca2.github.io" target="_blank" rel="noopener" data-i18n="footCode">Código deste site</a>
+    <a href="#topo" data-i18n="footTop">Voltar ao topo</a>
   </footer>
 
   <script src="script.js"></script>

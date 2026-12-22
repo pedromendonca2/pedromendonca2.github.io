@@ -1,325 +1,326 @@
-document.documentElement.classList.add("js");
+// O português é o próprio HTML; aqui ficam só os textos que não aparecem na página e as traduções.
+const WHATSAPP = "https://wa.me/5527999046516";
 
-const translations = {
+const textos = {
   pt: {
-    pageTitle: "Pedro Mendonça — Engenheiro de IA",
-    pageDescription: "Portfólio de Pedro Henrique Mendonça, engenheiro de IA e estudante de Ciência da Computação.",
-    skipLink: "Ir para o conteúdo",
-    menuOpen: "Abrir menu",
-    menuClose: "Fechar menu",
-    navAbout: "Sobre",
-    navExperience: "Experiência",
-    navProjects: "Projetos",
-    navContact: "Contato",
-    heroEyebrow: "Engenharia de IA • Vitória, ES",
-    heroTitle: "Eu construo inteligência que <span>vira produto.</span>",
-    heroLead: "Transformo dados, modelos e código em experiências úteis — da ideia ao software funcionando.",
-    heroProjects: "Explorar projetos",
-    heroContact: "Vamos conversar",
-    heroStudy: "Ciência da Computação • 8º período",
-    heroArtAlt: "Escultura de dados abstrata em tons azuis e violetas",
-    scroll: "Role para descobrir",
-    aboutKicker: "SOBRE",
-    aboutTitle: "Curiosidade técnica.<br /><span>Visão de produto.</span>",
-    aboutLead: "Sou Pedro, engenheiro de IA e estudante de Ciência da Computação. Gosto do ponto em que pesquisa, engenharia e experiência do usuário se encontram.",
-    aboutBody: "Meu trabalho é tirar ideias do papel: entender o problema, organizar os dados, experimentar modelos e construir a camada de software que coloca tudo em uso. Valorizo soluções claras, testáveis e bem documentadas.",
-    principleOneTitle: "Pensar antes de modelar",
-    principleOneBody: "Bons dados e um problema bem definido vêm primeiro.",
-    principleTwoTitle: "Construir para ser usado",
-    principleTwoBody: "Tecnologia só cria valor quando encontra pessoas.",
-    principleThreeTitle: "Evoluir com evidência",
-    principleThreeBody: "Testar, medir, aprender e melhorar continuamente.",
-    skillAi: "Inteligência & dados",
-    skillSoftware: "Produto & software",
-    skillTools: "Infra & qualidade",
-    experienceKicker: "TRAJETÓRIA",
-    experienceTitle: "Aprender fazendo.<br /><span>Entregar aprendendo.</span>",
-    experienceNote: "Uma trajetória guiada por problemas reais e vontade de construir.",
-    current: "ATUAL",
-    experienceRole: "Engenheiro de IA",
-    experienceBody: "Desenvolvimento de soluções de inteligência artificial aplicadas a produtos e processos de saúde.",
-    inProgress: "EM CURSO",
-    educationTitle: "Ciência da Computação",
-    educationBody: "8º período, aprofundando fundamentos de software, dados e inteligência artificial.",
-    projectsKicker: "PROJETOS SELECIONADOS",
-    projectsTitle: "Do conceito ao<br /><span>repositório.</span>",
-    projectsNote: "Projetos que combinam engenharia, dados e construção de produto.",
-    liftupType: "APP MOBILE • FULL STACK",
-    liftupBody: "Aplicativo fitness para criar, organizar e acompanhar treinos. Uma experiência mobile completa, apoiada por API, autenticação, persistência e testes.",
-    tiresiasType: "MACHINE LEARNING • DADOS",
-    tiresiasBody: "Pipeline de dados e machine learning para prever aluguéis residenciais na Grande Vitória, da coleta em múltiplas fontes à validação e inferência do modelo.",
-    hackatruckType: "PROGRAMA DE INOVAÇÃO • IA & MOBILE",
-    hackatruckBody: "Aplicativo iOS desenvolvido em Swift durante o HackaTruck, explorando integração com serviços cognitivos, nuvem e construção de produto mobile.",
-    hackatruckImageAlt: "Prévia do aplicativo iOS desenvolvido em Swift no HackaTruck",
-    tovType: "WEBSITE • DESENVOLVIMENTO WEB",
-    tovBody: "Website institucional para escritório de advocacia, com foco em presença digital, clareza de informação e experiência responsiva.",
-    tovImageAlt: "Prévia visual do website institucional da TOV Adv",
-    viewRepository: "Ver repositório",
-    viewWebsite: "Ver site",
-    contactKicker: "CONTATO",
-    contactTitle: "Tem uma ideia em mente?<br /><span>Vamos construí-la.</span>",
-    contactBody: "Estou disponível para conversar sobre projetos, pesquisa, tecnologia e boas oportunidades.",
-    footerMade: "Projetado e construído com intenção.",
-    backTop: "Voltar ao topo",
+    waHello: "Olá, Pedro! Vi o seu site e queria conversar sobre um projeto.",
+    waSite: "Olá, Pedro! Vi o seu site e quero um orçamento para um site.",
+    waMarket: "Olá, Pedro! Vi o seu site e quero ajuda com a minha loja em marketplace.",
+    waAuto: "Olá, Pedro! Vi o seu site e quero automatizar uma tarefa.",
+    waSys: "Olá, Pedro! Vi o seu site e quero conversar sobre um sistema sob medida.",
+    orderHello: "Olá, Pedro! Meu nome é",
+    orderNeed: "Preciso de:",
   },
   en: {
-    pageTitle: "Pedro Mendonça — AI Engineer",
-    pageDescription: "Portfolio of Pedro Henrique Mendonça, AI engineer and Computer Science student.",
-    skipLink: "Skip to content",
-    menuOpen: "Open menu",
-    menuClose: "Close menu",
+    pageTitle: "Pedro Mendonça: websites, marketplaces and automation",
+    skip: "Skip to content",
+    navLabel: "Sections",
+    langLabel: "Language",
+    navServices: "Services",
+    navWork: "Work",
+    navHow: "How it works",
     navAbout: "About",
-    navExperience: "Experience",
-    navProjects: "Projects",
-    navContact: "Contact",
-    heroEyebrow: "AI Engineering • Vitória, Brazil",
-    heroTitle: "I build intelligence that <span>becomes a product.</span>",
-    heroLead: "I turn data, models, and code into useful experiences — from the initial idea to working software.",
-    heroProjects: "Explore projects",
-    heroContact: "Let's talk",
-    heroStudy: "Computer Science • 8th semester",
-    heroArtAlt: "Abstract data sculpture in blue and violet tones",
-    scroll: "Scroll to discover",
-    aboutKicker: "ABOUT",
-    aboutTitle: "Technical curiosity.<br /><span>Product vision.</span>",
-    aboutLead: "I'm Pedro, an AI engineer and Computer Science student. I enjoy the point where research, engineering, and user experience meet.",
-    aboutBody: "My job is to bring ideas to life: understand the problem, organize the data, experiment with models, and build the software layer that puts everything to use. I value clear, testable, and well-documented solutions.",
-    principleOneTitle: "Think before modeling",
-    principleOneBody: "Good data and a well-defined problem come first.",
-    principleTwoTitle: "Build to be used",
-    principleTwoBody: "Technology creates value when it reaches people.",
-    principleThreeTitle: "Evolve through evidence",
-    principleThreeBody: "Test, measure, learn, and improve continuously.",
-    skillAi: "Intelligence & data",
-    skillSoftware: "Product & software",
-    skillTools: "Infrastructure & quality",
-    experienceKicker: "JOURNEY",
-    experienceTitle: "Learn by building.<br /><span>Deliver by learning.</span>",
-    experienceNote: "A journey shaped by real problems and the drive to build.",
-    current: "CURRENT",
-    experienceRole: "AI Engineer",
-    experienceBody: "Developing artificial intelligence solutions applied to healthcare products and processes.",
-    inProgress: "IN PROGRESS",
-    educationTitle: "Computer Science",
-    educationBody: "8th semester, deepening my foundations in software, data, and artificial intelligence.",
-    projectsKicker: "SELECTED PROJECTS",
-    projectsTitle: "From concept to<br /><span>repository.</span>",
-    projectsNote: "Projects combining engineering, data, and product development.",
-    liftupType: "MOBILE APP • FULL STACK",
-    liftupBody: "A fitness app for creating, organizing, and tracking workouts. A complete mobile experience backed by an API, authentication, persistence, and testing.",
-    tiresiasType: "MACHINE LEARNING • DATA",
-    tiresiasBody: "A data and machine learning pipeline to predict residential rents in Greater Vitória, from multi-source collection to model validation and inference.",
-    hackatruckType: "INNOVATION PROGRAM • AI & MOBILE",
-    hackatruckBody: "An iOS app built in Swift during HackaTruck, exploring cognitive services, cloud integration, and mobile product development.",
-    hackatruckImageAlt: "Preview of the iOS app built in Swift at HackaTruck",
-    tovType: "WEBSITE • WEB DEVELOPMENT",
-    tovBody: "Institutional website for a law firm, focused on digital presence, clear information, and a responsive user experience.",
-    tovImageAlt: "Visual preview of the TOV Adv institutional website",
-    viewRepository: "View repository",
-    viewWebsite: "View website",
-    contactKicker: "CONTACT",
-    contactTitle: "Have an idea in mind?<br /><span>Let's build it.</span>",
-    contactBody: "I'm open to conversations about projects, research, technology, and meaningful opportunities.",
-    footerMade: "Designed and built with intention.",
-    backTop: "Back to top",
+    navQuote: "Get a quote",
+    heroTitle: "I take care of the digital side of your business.",
+    heroLead: "I'm Pedro Mendonça, a developer in Vitória, Brazil. I build websites, manage marketplace stores and automate the repetitive work that eats up your team's time.",
+    heroWhats: "Message me on WhatsApp",
+    heroWork: "See my work",
+    heroArt: "Illustration of an office overlooking Vitória's Third Bridge and the Penha Convent",
+    signOpen: "Open",
+    drawerAuto: "Automation",
+    drawerSites: "Websites",
+    drawerMarket: "Marketplace",
+    servicesTitle: "What I can do for you",
+    servicesLead: "Hire me for one thing or for all of it. The person you talk to is the person who does the work.",
+    siteTitle: "Websites and landing pages",
+    siteBody: "A place of your own where customers see what you sell and get in touch.",
+    site1: "Company site, catalogue or campaign page",
+    site2: "Fast, built for phones and ready for Google",
+    site3: "Domain, hosting and WhatsApp button set up",
+    siteCta: "I want a website",
+    marketTitle: "Marketplace management",
+    marketBody: "Your listings, prices and orders kept in order on any marketplace you sell on.",
+    market1: "Listings written and reviewed: title, photos and specifications",
+    market2: "Prices and stock checked across channels",
+    market3: "Reports on what sold, what stalled and what to change",
+    marketCta: "I want help with my store",
+    autoTitle: "Automation",
+    autoBody: "If someone copies and pastes the same thing every week, a program can do it.",
+    auto1: "Spreadsheets and reports that fill themselves in",
+    auto2: "Connections between the systems you already use",
+    auto3: "First-contact replies and alerts on WhatsApp",
+    autoCta: "I want to automate a task",
+    sysTitle: "Custom systems and AI",
+    sysBody: "For when the spreadsheet can't cope and no off-the-shelf program fits.",
+    sys1: "Dashboards, records and customer areas with login",
+    sys2: "Assistants that answer from your own documents",
+    sys3: "Apps for Android and iPhone",
+    sysCta: "I want a system",
+    workTitle: "Work",
+    workLead: "Projects I built alone or in a team, and what each one delivers.",
+    absAlt: "Absconditus home page in Portuguese",
+    absBody: "A digital library in Portuguese and English with more than 600 pages online. It has search, reader accounts, synced highlights and offline reading once installed on a phone.",
+    absBody2: "The whole site, the PDFs and the EPUBs are generated by code from the texts, so publishing a new book takes no manual page building. Built by two people.",
+    absLink: "Visit absconditus.org",
+    tovAlt: "Home page of the TOV law firm website",
+    tovBody: "Website for a law firm in Vitória. It has a page for each practice area, an articles section, common questions, a map and direct contact on WhatsApp.",
+    tovBody2: "Includes a privacy notice and privacy preferences. Built by two people, at Meridian.",
+    tovLink: "Visit tov.adv.br",
+    ragQ: "What is the current losartan dose?",
+    ragA: "50 mg once a day, according to the note of 12 March. The previous dose was 25 mg.",
+    ragQ2: "Any chest pain reported in the last year?",
+    ragA2: "The notes from that period have no record of it.",
+    ragNote: "Illustrative conversation with made-up data.",
+    ragTitle: "Medical records assistant",
+    ragBody: "Built at Ease Saúde. Doctors ask in plain language and get an answer based on the patient's history, or request a summary organised in seven sections.",
+    ragBody2: "In tests, summarising a history of 100 entries took 28 to 35 seconds, with the AI model running on a private server.",
+    tirType: "Property",
+    tirTypeV: "House in Valparaíso, Serra",
+    tirArea: "Area",
+    tirRooms: "Rooms",
+    tirRoomsV: "4 bedrooms, 3 bathrooms, 3 parking spaces",
+    tirEst: "Estimated monthly rent",
+    tirPrice: "R$ 5,250",
+    tirNote: "Real model output for one of the examples in the repository.",
+    tirBody: "Estimates the rent of houses and flats in seven cities of Greater Vitória from the details in a listing.",
+    tirBody2: "Evaluated on 726 properties: for half of them, the error was below 17.5%. Built by a team of three at UFES.",
+    tirLink: "See the Tirésias code",
+    liftAlt1: "LiftUp home screen with saved workouts",
+    liftAlt2: "LiftUp workout creation screen",
+    liftBody: "A workout app that runs without internet or sign-up. It times the session and works out the next load from the repetitions you managed.",
+    liftBody2: "Automated tests run on every code change. Built by a team of three.",
+    liftLink: "See the LiftUp code",
+    moreTitle: "Also built",
+    moreKipu: "Smart contract that takes in tokens and converts them all to digital dollars.",
+    codeKipu: "KipuBank code",
+    moreAudioT: "Audio streaming",
+    moreAudio: "Python server that streams music to several listeners at once.",
+    codeAudio: "Streaming code",
+    moreHacka: "iPhone apps in Swift, made during the training programme.",
+    codeHacka: "App code",
+    howTitle: "How it works",
+    how1: "Talk",
+    how1b: "You describe the problem. I tell you whether it can be solved and whether it's worth it.",
+    how2: "Proposal",
+    how2b: "You get the scope, the deadline and the price in writing.",
+    how3: "Build",
+    how3b: "You follow along on a test link and ask for changes before launch.",
+    how4: "Handover",
+    how4b: "Everything is in your name, with the logins and an explanation of how to use it.",
+    aboutTitle: "Who does the work",
+    about1: "I'm a full-stack developer: I build the screen your customer sees, the server behind it and the launch. My recent projects have involved a lot of artificial intelligence.",
+    about2: "I've built a system for doctors, an app for people who train and a library for people who read. Each time, I start with who will use it and what they need to get done.",
+    job1: "IT manager, Controltech",
+    job1b: "Current job, at an accounting and auditing firm.",
+    job2: "Full-stack developer, Ease Saúde",
+    job2b: "A year and a half developing software for healthcare.",
+    job3: "Computer Science, UFES",
+    job3b: "Degree in progress, 8th semester.",
+    contactTitle: "Tell me what you need",
+    contactLead: "Fill in the request and it opens ready to send in your WhatsApp. Or write to me directly here.",
+    formNeed: "What do you need?",
+    optSite: "Website",
+    optMarket: "Marketplace",
+    optAuto: "Automation",
+    optSys: "System or AI",
+    optOther: "Not sure yet",
+    formName: "Your name",
+    formMsg: "Tell me a little about your business and the problem",
+    formSend: "Open request in WhatsApp",
+    formNote: "This site does not store what you write here.",
+    footCode: "Code of this site",
+    footTop: "Back to top",
+    waHello: "Hi Pedro! I saw your website and would like to talk about a project.",
+    waSite: "Hi Pedro! I saw your website and would like a quote for a website.",
+    waMarket: "Hi Pedro! I saw your website and need help with my marketplace store.",
+    waAuto: "Hi Pedro! I saw your website and want to automate a task.",
+    waSys: "Hi Pedro! I saw your website and want to talk about a custom system.",
+    orderHello: "Hi Pedro! My name is",
+    orderNeed: "I need:",
   },
   de: {
-    pageTitle: "Pedro Mendonça — KI-Ingenieur",
-    pageDescription: "Portfolio von Pedro Henrique Mendonça, KI-Ingenieur und Informatikstudent.",
-    skipLink: "Zum Inhalt springen",
-    menuOpen: "Menü öffnen",
-    menuClose: "Menü schließen",
+    pageTitle: "Pedro Mendonça: Websites, Marktplätze und Automatisierung",
+    skip: "Zum Inhalt springen",
+    navLabel: "Bereiche",
+    langLabel: "Sprache",
+    navServices: "Leistungen",
+    navWork: "Projekte",
+    navHow: "Ablauf",
     navAbout: "Über mich",
-    navExperience: "Erfahrung",
-    navProjects: "Projekte",
-    navContact: "Kontakt",
-    heroEyebrow: "KI-Engineering • Vitória, Brasilien",
-    heroTitle: "Ich entwickle Intelligenz, die <span>zum Produkt wird.</span>",
-    heroLead: "Ich verwandle Daten, Modelle und Code in nützliche Erlebnisse — von der Idee bis zur funktionierenden Software.",
-    heroProjects: "Projekte entdecken",
-    heroContact: "Kontakt aufnehmen",
-    heroStudy: "Informatik • 8. Semester",
-    heroArtAlt: "Abstrakte Datenskulptur in Blau- und Violetttönen",
-    scroll: "Weiter entdecken",
-    aboutKicker: "ÜBER MICH",
-    aboutTitle: "Technische Neugier.<br /><span>Produktvision.</span>",
-    aboutLead: "Ich bin Pedro, KI-Ingenieur und Informatikstudent. Mich begeistert der Punkt, an dem Forschung, Engineering und Nutzererfahrung zusammenkommen.",
-    aboutBody: "Meine Arbeit bringt Ideen in die Praxis: das Problem verstehen, Daten strukturieren, Modelle erproben und die Softwareschicht entwickeln, die alles nutzbar macht. Ich schätze klare, testbare und gut dokumentierte Lösungen.",
-    principleOneTitle: "Vor dem Modellieren denken",
-    principleOneBody: "Gute Daten und ein klar definiertes Problem stehen am Anfang.",
-    principleTwoTitle: "Für echte Nutzung entwickeln",
-    principleTwoBody: "Technologie schafft Wert, wenn sie Menschen erreicht.",
-    principleThreeTitle: "Mit Evidenz weiterentwickeln",
-    principleThreeBody: "Testen, messen, lernen und kontinuierlich verbessern.",
-    skillAi: "Intelligenz & Daten",
-    skillSoftware: "Produkt & Software",
-    skillTools: "Infrastruktur & Qualität",
-    experienceKicker: "WERDEGANG",
-    experienceTitle: "Lernen durch Bauen.<br /><span>Liefern durch Lernen.</span>",
-    experienceNote: "Ein Weg, geprägt von realen Problemen und dem Antrieb, Neues zu schaffen.",
-    current: "AKTUELL",
-    experienceRole: "KI-Ingenieur",
-    experienceBody: "Entwicklung von Lösungen mit künstlicher Intelligenz für Produkte und Prozesse im Gesundheitswesen.",
-    inProgress: "LAUFEND",
-    educationTitle: "Informatik",
-    educationBody: "8. Semester mit Vertiefung in Software, Daten und künstlicher Intelligenz.",
-    projectsKicker: "AUSGEWÄHLTE PROJEKTE",
-    projectsTitle: "Vom Konzept zum<br /><span>Repository.</span>",
-    projectsNote: "Projekte, die Engineering, Daten und Produktentwicklung verbinden.",
-    liftupType: "MOBILE APP • FULL STACK",
-    liftupBody: "Eine Fitness-App zum Erstellen, Organisieren und Verfolgen von Trainings. Ein vollständiges mobiles Erlebnis mit API, Authentifizierung, Persistenz und Tests.",
-    tiresiasType: "MACHINE LEARNING • DATEN",
-    tiresiasBody: "Eine Daten- und Machine-Learning-Pipeline zur Vorhersage von Wohnungsmieten im Großraum Vitória — von der Erfassung aus mehreren Quellen bis zur Validierung und Inferenz.",
-    hackatruckType: "INNOVATIONSPROGRAMM • KI & MOBILE",
-    hackatruckBody: "Eine in Swift entwickelte iOS-App aus dem HackaTruck, die kognitive Services, Cloud-Integration und mobile Produktentwicklung verbindet.",
-    hackatruckImageAlt: "Vorschau der in Swift entwickelten iOS-App aus dem HackaTruck",
-    tovType: "WEBSITE • WEBENTWICKLUNG",
-    tovBody: "Institutionelle Website für eine Anwaltskanzlei mit Fokus auf digitale Präsenz, klare Informationen und responsive Nutzererfahrung.",
-    tovImageAlt: "Visuelle Vorschau der institutionellen TOV-Adv-Website",
-    viewRepository: "Repository ansehen",
-    viewWebsite: "Website ansehen",
-    contactKicker: "KONTAKT",
-    contactTitle: "Eine Idee im Kopf?<br /><span>Lassen Sie uns sie bauen.</span>",
-    contactBody: "Ich freue mich auf Gespräche über Projekte, Forschung, Technologie und spannende Möglichkeiten.",
-    footerMade: "Mit Sorgfalt gestaltet und entwickelt.",
-    backTop: "Nach oben",
+    navQuote: "Angebot anfragen",
+    heroTitle: "Ich kümmere mich um die digitale Seite Ihres Unternehmens.",
+    heroLead: "Ich bin Pedro Mendonça, Entwickler in Vitória, Brasilien. Ich baue Websites, betreue Shops auf Marktplätzen und automatisiere wiederkehrende Arbeit, die Ihr Team Zeit kostet.",
+    heroWhats: "Per WhatsApp schreiben",
+    heroWork: "Projekte ansehen",
+    heroArt: "Illustration eines Büros mit Blick auf die Dritte Brücke und das Kloster Penha in Vitória",
+    signOpen: "Offen",
+    drawerAuto: "Automation",
+    drawerSites: "Websites",
+    drawerMarket: "Marktplatz",
+    servicesTitle: "Was ich für Sie tun kann",
+    servicesLead: "Sie können eine einzelne Leistung oder alles zusammen beauftragen. Sie sprechen direkt mit der Person, die die Arbeit macht.",
+    siteTitle: "Websites und Landingpages",
+    siteBody: "Eine eigene Adresse, unter der Kunden Ihr Angebot verstehen und Sie erreichen.",
+    site1: "Firmenwebsite, Katalog oder Kampagnenseite",
+    site2: "Schnell, für das Handy gebaut und für Google vorbereitet",
+    site3: "Domain, Hosting und WhatsApp-Button eingerichtet",
+    siteCta: "Ich möchte eine Website",
+    marketTitle: "Marktplatz-Betreuung",
+    marketBody: "Ihre Angebote, Preise und Bestellungen bleiben gepflegt, auf jedem Marktplatz, auf dem Sie verkaufen.",
+    market1: "Angebote anlegen und prüfen: Titel, Fotos und Produktdaten",
+    market2: "Preise und Bestand auf allen Kanälen abgeglichen",
+    market3: "Berichte darüber, was sich verkauft, was stockt und was zu ändern ist",
+    marketCta: "Ich brauche Hilfe mit dem Shop",
+    autoTitle: "Automatisierung",
+    autoBody: "Wenn jemand jede Woche dasselbe kopiert und einfügt, kann das ein Programm übernehmen.",
+    auto1: "Tabellen und Berichte, die sich selbst ausfüllen",
+    auto2: "Verbindungen zwischen Ihren vorhandenen Systemen",
+    auto3: "Erste Antworten und Hinweise über WhatsApp",
+    autoCta: "Ich möchte eine Aufgabe automatisieren",
+    sysTitle: "Individuelle Systeme und KI",
+    sysBody: "Wenn die Tabelle nicht mehr reicht und kein fertiges Programm passt.",
+    sys1: "Dashboards, Datenverwaltung und Kundenbereiche mit Login",
+    sys2: "Assistenten, die anhand Ihrer Dokumente antworten",
+    sys3: "Apps für Android und iPhone",
+    sysCta: "Ich möchte ein System",
+    workTitle: "Projekte",
+    workLead: "Projekte, die ich allein oder im Team gebaut habe, und was sie leisten.",
+    absAlt: "Startseite von Absconditus auf Portugiesisch",
+    absBody: "Digitale Bibliothek auf Portugiesisch und Englisch mit mehr als 600 Seiten online. Mit Suche, Leserkonten, synchronisierten Markierungen und Offline-Lesen nach der Installation auf dem Handy.",
+    absBody2: "Die gesamte Website, die PDFs und die EPUBs werden per Programm aus den Texten erzeugt. Für ein neues Buch muss keine Seite von Hand gebaut werden. Zu zweit entwickelt.",
+    absLink: "absconditus.org besuchen",
+    tovAlt: "Startseite der Website der Kanzlei TOV",
+    tovBody: "Website einer Anwaltskanzlei in Vitória. Mit einer Seite für jedes Rechtsgebiet, Artikeln, häufigen Fragen, Karte und direktem Kontakt über WhatsApp.",
+    tovBody2: "Mit Datenschutzhinweis und Datenschutzeinstellungen. Zu zweit bei Meridian entwickelt.",
+    tovLink: "tov.adv.br besuchen",
+    ragQ: "Wie hoch ist die aktuelle Losartan-Dosis?",
+    ragA: "50 mg einmal täglich, laut Eintrag vom 12.03. Zuvor waren es 25 mg.",
+    ragQ2: "Gab es im letzten Jahr Brustschmerzen?",
+    ragA2: "In den Einträgen dieses Zeitraums ist nichts dazu vermerkt.",
+    ragNote: "Beispielgespräch mit erfundenen Daten.",
+    ragTitle: "Assistent für Patientenakten",
+    ragBody: "Entwickelt bei Ease Saúde. Ärztinnen und Ärzte fragen in normaler Sprache und erhalten eine Antwort aus der Patientengeschichte oder eine Zusammenfassung in sieben Abschnitten.",
+    ragBody2: "In Tests dauerte die Zusammenfassung von 100 Einträgen 28 bis 35 Sekunden, mit dem KI-Modell auf einem eigenen Server.",
+    tirType: "Immobilie",
+    tirTypeV: "Haus in Valparaíso, Serra",
+    tirArea: "Fläche",
+    tirRooms: "Räume",
+    tirRoomsV: "4 Schlafzimmer, 3 Bäder, 3 Stellplätze",
+    tirEst: "Geschätzte Monatsmiete",
+    tirPrice: "R$ 5.250",
+    tirNote: "Echte Ausgabe des Modells für ein Beispiel aus dem Repository.",
+    tirBody: "Schätzt die Miete von Häusern und Wohnungen in sieben Städten im Großraum Vitória anhand der Angaben einer Anzeige.",
+    tirBody2: "Mit 726 Immobilien geprüft: Bei der Hälfte lag der Fehler unter 17,5 %. Zu dritt an der UFES entwickelt.",
+    tirLink: "Code von Tirésias ansehen",
+    liftAlt1: "Startbildschirm von LiftUp mit gespeicherten Trainings",
+    liftAlt2: "LiftUp-Bildschirm zum Anlegen eines Trainings",
+    liftBody: "Trainings-App, die ohne Internet und ohne Anmeldung funktioniert. Sie stoppt die Zeit und berechnet das nächste Gewicht aus den geschafften Wiederholungen.",
+    liftBody2: "Automatische Tests laufen bei jeder Codeänderung. Zu dritt entwickelt.",
+    liftLink: "Code von LiftUp ansehen",
+    moreTitle: "Weitere Arbeiten",
+    moreKipu: "Smart Contract, der Token annimmt und alles in digitale Dollar umwandelt.",
+    codeKipu: "Code von KipuBank",
+    moreAudioT: "Audio-Streaming",
+    moreAudio: "Python-Server, der Musik an mehrere Hörer gleichzeitig überträgt.",
+    codeAudio: "Code des Streamings",
+    moreHacka: "iPhone-Apps in Swift, entstanden im Ausbildungsprogramm.",
+    codeHacka: "Code der Apps",
+    howTitle: "So läuft es ab",
+    how1: "Gespräch",
+    how1b: "Sie schildern das Problem. Ich sage Ihnen, ob es lösbar ist und ob es sich lohnt.",
+    how2: "Angebot",
+    how2b: "Sie erhalten Umfang, Termin und Preis schriftlich.",
+    how3: "Umsetzung",
+    how3b: "Sie verfolgen den Stand über einen Testlink und wünschen Änderungen vor dem Start.",
+    how4: "Übergabe",
+    how4b: "Alles läuft auf Ihren Namen, mit Zugängen und einer Erklärung zur Nutzung.",
+    aboutTitle: "Wer die Arbeit macht",
+    about1: "Ich bin Full-Stack-Entwickler: Ich baue die Oberfläche für Ihre Kunden, den Server dahinter und bringe alles online. In den letzten Projekten ging es viel um künstliche Intelligenz.",
+    about2: "Ich habe ein System für Ärzte, eine App für Sportler und eine Bibliothek für Leser gebaut. Am Anfang steht immer die Frage, wer es nutzt und was diese Person erledigen muss.",
+    job1: "IT-Leiter, Controltech",
+    job1b: "Aktuelle Stelle in einer Kanzlei für Buchhaltung und Wirtschaftsprüfung.",
+    job2: "Full-Stack-Entwickler, Ease Saúde",
+    job2b: "Anderthalb Jahre Softwareentwicklung für das Gesundheitswesen.",
+    job3: "Informatik, UFES",
+    job3b: "Laufendes Studium, 8. Semester.",
+    contactTitle: "Erzählen Sie, was Sie brauchen",
+    contactLead: "Füllen Sie die Anfrage aus, und sie öffnet sich fertig in Ihrem WhatsApp. Oder schreiben Sie mir direkt.",
+    formNeed: "Was brauchen Sie?",
+    optSite: "Website",
+    optMarket: "Marktplatz",
+    optAuto: "Automatisierung",
+    optSys: "System oder KI",
+    optOther: "Weiß ich noch nicht",
+    formName: "Ihr Name",
+    formMsg: "Erzählen Sie kurz von Ihrem Unternehmen und dem Problem",
+    formSend: "Anfrage in WhatsApp öffnen",
+    formNote: "Diese Website speichert nicht, was Sie hier schreiben.",
+    footCode: "Code dieser Website",
+    footTop: "Nach oben",
+    waHello: "Hallo Pedro! Ich habe Ihre Website gesehen und möchte über ein Projekt sprechen.",
+    waSite: "Hallo Pedro! Ich habe Ihre Website gesehen und möchte ein Angebot für eine Website.",
+    waMarket: "Hallo Pedro! Ich habe Ihre Website gesehen und brauche Hilfe mit meinem Marktplatz-Shop.",
+    waAuto: "Hallo Pedro! Ich habe Ihre Website gesehen und möchte eine Aufgabe automatisieren.",
+    waSys: "Hallo Pedro! Ich habe Ihre Website gesehen und möchte über ein individuelles System sprechen.",
+    orderHello: "Hallo Pedro! Mein Name ist",
+    orderNeed: "Ich brauche:",
   },
 };
 
-const languageButtons = document.querySelectorAll("[data-lang]");
-const textElements = document.querySelectorAll("[data-i18n]");
-const htmlElements = document.querySelectorAll("[data-i18n-html]");
-const altElements = document.querySelectorAll("[data-i18n-alt]");
-const menuToggle = document.querySelector(".menu-toggle");
-const mainNav = document.querySelector(".main-nav");
-const siteHeader = document.querySelector(".site-header");
-const descriptionMeta = document.querySelector('meta[name="description"]');
-let currentLanguage = "pt";
+const idiomaHtml = { pt: "pt-BR", en: "en", de: "de" };
+let idioma = "pt";
 
-function setLanguage(language) {
-  const dictionary = translations[language];
-  if (!dictionary) return;
+// Cada par: atributo que guarda a chave e como ler ou gravar o texto.
+const alvos = [
+  ["data-i18n", (el) => el.textContent, (el, v) => { el.textContent = v; }],
+  ["data-i18n-alt", (el) => el.alt, (el, v) => { el.alt = v; }],
+  ["data-i18n-label", (el) => el.getAttribute("aria-label"), (el, v) => { el.setAttribute("aria-label", v); }],
+];
 
-  currentLanguage = language;
-
-  textElements.forEach((element) => {
-    const key = element.dataset.i18n;
-    if (dictionary[key]) element.textContent = dictionary[key];
-  });
-
-  htmlElements.forEach((element) => {
-    const key = element.dataset.i18nHtml;
-    if (dictionary[key]) element.innerHTML = dictionary[key];
-  });
-
-  altElements.forEach((element) => {
-    const key = element.dataset.i18nAlt;
-    if (dictionary[key]) element.alt = dictionary[key];
-  });
-
-  languageButtons.forEach((button) => {
-    const isActive = button.dataset.lang === language;
-    button.classList.toggle("active", isActive);
-    button.setAttribute("aria-pressed", String(isActive));
-  });
-
-  document.documentElement.lang = { pt: "pt-BR", en: "en", de: "de" }[language];
-  document.title = dictionary.pageTitle;
-  descriptionMeta?.setAttribute("content", dictionary.pageDescription);
-  updateMenuLabel();
-
-  try {
-    localStorage.setItem("portfolio-language", language);
-  } catch (_) {
-    // The site still works when storage is unavailable.
+textos.pt.pageTitle = document.title;
+for (const [atributo, ler] of alvos) {
+  for (const el of document.querySelectorAll(`[${atributo}]`)) {
+    textos.pt[el.getAttribute(atributo)] = ler(el);
   }
 }
 
-function updateMenuLabel() {
-  if (!menuToggle) return;
-  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-  const key = isOpen ? "menuClose" : "menuOpen";
-  menuToggle.setAttribute("aria-label", translations[currentLanguage][key]);
+const t = (chave) => textos[idioma][chave] ?? textos.pt[chave];
+const linkWhatsApp = (mensagem) => `${WHATSAPP}?text=${encodeURIComponent(mensagem)}`;
+
+function trocarIdioma(novo) {
+  idioma = textos[novo] ? novo : "pt";
+  document.documentElement.lang = idiomaHtml[idioma];
+  document.title = t("pageTitle");
+  for (const [atributo, , gravar] of alvos) {
+    for (const el of document.querySelectorAll(`[${atributo}]`)) gravar(el, t(el.getAttribute(atributo)));
+  }
+  for (const el of document.querySelectorAll("[data-wa]")) el.href = linkWhatsApp(t(el.dataset.wa));
+  for (const botao of document.querySelectorAll("[data-lang]")) {
+    botao.setAttribute("aria-pressed", String(botao.dataset.lang === idioma));
+  }
 }
 
-function closeMenu() {
-  menuToggle?.setAttribute("aria-expanded", "false");
-  mainNav?.classList.remove("open");
-  document.body.classList.remove("menu-open");
-  updateMenuLabel();
-}
-
-languageButtons.forEach((button) => {
-  button.addEventListener("click", () => setLanguage(button.dataset.lang));
-});
-
-menuToggle?.addEventListener("click", () => {
-  const willOpen = menuToggle.getAttribute("aria-expanded") !== "true";
-  menuToggle.setAttribute("aria-expanded", String(willOpen));
-  mainNav?.classList.toggle("open", willOpen);
-  document.body.classList.toggle("menu-open", willOpen);
-  updateMenuLabel();
-});
-
-mainNav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
-
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") closeMenu();
-});
-
-window.addEventListener("resize", () => {
-  if (window.innerWidth > 760) closeMenu();
-});
-
-function updateHeader() {
-  siteHeader?.classList.toggle("scrolled", window.scrollY > 18);
-}
-
-window.addEventListener("scroll", updateHeader, { passive: true });
-updateHeader();
-
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const revealElements = document.querySelectorAll(".reveal");
-
-if ("IntersectionObserver" in window && !reducedMotion) {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const delay = Number(entry.target.dataset.revealDelay || 0);
-        window.setTimeout(() => entry.target.classList.add("is-visible"), delay);
-        observer.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.12, rootMargin: "0px 0px -50px" },
-  );
-
-  revealElements.forEach((element) => observer.observe(element));
-} else {
-  revealElements.forEach((element) => element.classList.add("is-visible"));
-}
-
-const heroArt = document.querySelector("#hero-art");
-
-if (heroArt && !reducedMotion && window.matchMedia("(pointer: fine)").matches) {
-  heroArt.addEventListener("pointermove", (event) => {
-    const bounds = heroArt.getBoundingClientRect();
-    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
-    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-    heroArt.style.transform = `perspective(1000px) rotateY(${x * 5}deg) rotateX(${-y * 5}deg)`;
-  });
-
-  heroArt.addEventListener("pointerleave", () => {
-    heroArt.style.transform = "perspective(1000px) rotateY(-2deg) rotateX(1deg)";
+for (const botao of document.querySelectorAll("[data-lang]")) {
+  botao.addEventListener("click", () => {
+    trocarIdioma(botao.dataset.lang);
+    try { localStorage.setItem("portfolio-language", idioma); } catch { /* navegação privada */ }
   });
 }
 
-document.querySelector("#year").textContent = new Date().getFullYear();
-
-let storedLanguage = "pt";
-try {
-  storedLanguage = localStorage.getItem("portfolio-language") || "pt";
-} catch (_) {
-  storedLanguage = "pt";
+function montarPedido(form) {
+  const servicos = [...form.querySelectorAll("input[name=servico]:checked")]
+    .map((el) => el.nextElementSibling.textContent);
+  const linhas = [`${t("orderHello")} ${form.nome.value.trim()}.`];
+  if (servicos.length) linhas.push(`${t("orderNeed")} ${servicos.join(", ")}.`);
+  if (form.detalhes.value.trim()) linhas.push(form.detalhes.value.trim());
+  return linhas.join("\n");
 }
-setLanguage(translations[storedLanguage] ? storedLanguage : "pt");
+
+document.querySelector("#pedido").addEventListener("submit", (evento) => {
+  evento.preventDefault();
+  window.open(linkWhatsApp(montarPedido(evento.currentTarget)), "_blank", "noopener");
+});
+
+let salvo = null;
+try { salvo = localStorage.getItem("portfolio-language"); } catch { /* navegação privada */ }
+trocarIdioma(salvo || "pt");

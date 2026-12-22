@@ -1,36 +1,24 @@
-# Pedro Mendonça — Portfolio
+# Pedro Mendonça
 
-Portfólio pessoal de **Pedro Henrique Mendonça**, engenheiro de IA e estudante de Ciência da Computação.
+Site de **Pedro Henrique Mendonça**, desenvolvedor em Vitória, ES: serviços, trabalhos e pedido de orçamento.
 
 ### [Acessar o site →](https://pedromendonca2.github.io/)
 
-## Sobre o projeto
+## Como é feito
 
-Site estático responsivo construído com HTML, CSS e JavaScript, sem dependências de runtime. A experiência apresenta trajetória, competências, formas de contato e projetos selecionados.
+HTML, CSS e JavaScript, sem dependências nem etapa de build. As fontes (Gabarito e Figtree) vêm do Google Fonts.
 
-- Interface responsiva para desktop, tablet e celular.
-- Conteúdo em português, inglês e alemão.
-- Animações progressivas com suporte a `prefers-reduced-motion`.
-- Navegação e componentes preparados para teclado e leitores de tela.
-- Metadados para compartilhamento e mecanismos de busca.
+- Português, inglês e alemão. O português fica no próprio `index.html`; as traduções ficam em `script.js`, ligadas pela chave do atributo `data-i18n`.
+- O formulário monta o pedido e abre o WhatsApp com a mensagem pronta. Nada é enviado a servidor nem guardado.
+- Funciona por teclado e com leitor de tela, e respeita `prefers-reduced-motion`.
 
-## Projetos apresentados
-
-- [LiftUp](https://github.com/pedromendonca2/liftup) — aplicativo fitness full stack com React Native, Expo, Node.js e PostgreSQL.
-- [Tiresias](https://github.com/ia-ufes/2026-1-projeto-grupo-14) — pipeline de dados e machine learning para predição de aluguéis residenciais.
-- [HackaTruck](https://hackatruck.com.br/) — programa de inovação com foco em desenvolvimento mobile, nuvem e IA aplicada.
-- [TOV Adv](https://tovadv.com.br/) — website institucional para escritório de advocacia.
-
-Os códigos desses projetos vivem em repositórios próprios. As pastas locais `LiftUp/` e `tiresias/` não fazem parte da aplicação do portfólio.
+Ao mudar um texto em português, atualize a mesma chave em `en` e `de`.
 
 ## Estrutura
 
 ```text
 .
-├── assets/
-│   ├── hackatruck-app.svg
-│   ├── tov-website.svg
-│   └── hero-ai.webp
+├── assets/       # telas dos projetos, favicon e imagem de compartilhamento (og.png)
 ├── index.html
 ├── styles.css
 └── script.js
